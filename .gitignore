@@ -1,3 +1,5 @@
-.DS_Store
-cache/*
+cache
+PHP-FIG.docset
 PHP-FIG.tgz
+__pycache__
+.DS_Store

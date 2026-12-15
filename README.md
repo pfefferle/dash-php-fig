@@ -11,7 +11,7 @@ dash-php-fig is a docset for [Dash](https://kapeli.com/dash) with the documents 
 ## Installing
 
 Open the preferences of Dash, switch to `Downloads`, click `+` and enter the feed URL
-`https://raw.githubusercontent.com/pfefferle/dash-php-fig/master/PHP-FIG.xml`.
+`https://raw.githubusercontent.com/pfefferle/dash-php-fig/main/PHP-FIG.xml`.
 
 ## Build
 
@@ -23,7 +23,7 @@ New PSRs, PERs and bylaws are added automatically, as soon as they are part of t
 
 ## Release
 
-Run the "Release docset" workflow on the `master` branch and enter the new version. It builds the docset from the latest documents, creates the GitHub release and updates `PHP-FIG.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
+Run the "Release docset" workflow on the `main` branch and enter the new version. It builds the docset from the latest documents, creates the GitHub release and updates `PHP-FIG.xml`, so that Dash offers the update. On any other branch, the workflow only builds the docset and attaches it to the run.
 
 ## Licenses
 
